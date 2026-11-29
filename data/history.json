@@ -17373,5 +17373,84 @@
       "ml_adjustments": {}
     },
     "feedback": null
+  },
+  {
+    "date": "2026-11-29",
+    "timestamp": "2026-11-29T03:00:16.459391",
+    "weather": {
+      "temperature": 0.4,
+      "feels_like": -5.6,
+      "precipitation_current": 0.0,
+      "wind_speed": 25.2,
+      "wind_gusts": 44.6,
+      "cloud_cover": 100,
+      "humidity": 86,
+      "uv_index_current": 0.0,
+      "weather_code": 3,
+      "weather_description": "Overskyet",
+      "uv_index_max": 0.6,
+      "precipitation_sum": 0.3,
+      "precipitation_probability": 59,
+      "temp_min": 0.4,
+      "temp_max": 1.9,
+      "humidity_max": 93,
+      "wind_speed_max": 27.7,
+      "feels_like_max": -15.3,
+      "sunrise": "2026-11-29T08:18",
+      "sunset": "2026-11-29T15:54",
+      "fetched_at": "2026-11-29T03:00:16.530638"
+    },
+    "pollen": {
+      "region": "48",
+      "grass": 0,
+      "grass_level": "ingen",
+      "birch": 0,
+      "birch_level": "ingen",
+      "mugwort": 0,
+      "mugwort_level": "ingen",
+      "el": 0,
+      "el_level": "ingen",
+      "hassel": 0,
+      "hassel_level": "ingen",
+      "elm": 0,
+      "is_season": false,
+      "api_ok": true,
+      "grass_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "birch_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "mugwort_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "el_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "forecast_dates": [
+        "30. Nov",
+        "1. Dec",
+        "2. Dec"
+      ]
+    },
+    "recommendation": {
+      "spf": "Ingen solcreme nødvendig",
+      "pill": false,
+      "umbrella": true,
+      "clothing_outer": "Vinterjakke",
+      "clothing_layers": "Lag på lag",
+      "summary": "Vinterjakke, Paraply",
+      "ml_override": false,
+      "ml_adjustments": {}
+    },
+    "feedback": null
   }
 ]
