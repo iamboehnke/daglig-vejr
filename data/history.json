@@ -18562,5 +18562,88 @@
       "ml_adjustments": {}
     },
     "feedback": null
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T03:00:14.481015",
+    "weather": {
+      "temperature": 7.6,
+      "feels_like": 4.0,
+      "precipitation_current": 0.0,
+      "wind_speed": 19.8,
+      "wind_gusts": 46.8,
+      "cloud_cover": 100,
+      "humidity": 96,
+      "uv_index_current": 0.0,
+      "weather_code": 51,
+      "weather_description": "Let drizzle",
+      "uv_index_max": 0.8,
+      "precipitation_sum": 3.6,
+      "precipitation_probability": 100,
+      "temp_min": 5.8,
+      "temp_max": 8.3,
+      "humidity_max": 96,
+      "wind_speed_max": 32.8,
+      "feels_like_max": -7.9,
+      "sunrise": "2026-12-28T08:46",
+      "sunset": "2026-12-28T15:53",
+      "fetched_at": "2026-12-28T03:00:14.722853"
+    },
+    "pollen": {
+      "region": "48",
+      "grass": 0,
+      "grass_level": "ingen",
+      "birch": 0,
+      "birch_level": "ingen",
+      "mugwort": 0,
+      "mugwort_level": "ingen",
+      "el": 0,
+      "el_level": "ingen",
+      "hassel": 0,
+      "hassel_level": "ingen",
+      "elm": 0,
+      "is_season": false,
+      "api_ok": true,
+      "grass_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "birch_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "mugwort_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "el_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "forecast_dates": [
+        "29. Dec",
+        "30. Dec",
+        "31. Dec"
+      ]
+    },
+    "recommendation": {
+      "spf": "Ingen solcreme nødvendig",
+      "pill": false,
+      "umbrella": true,
+      "clothing_outer": "Efterårsjakke",
+      "clothing_layers": "Trøje + jakke",
+      "summary": "Efterårsjakke, Paraply",
+      "ml_override": true,
+      "ml_adjustments": {
+        "pill_grass_threshold": 20,
+        "umbrella_prob_threshold": 40,
+        "spf_threshold_offset": 0.5
+      }
+    },
+    "feedback": null
   }
 ]
