@@ -18645,5 +18645,84 @@
       }
     },
     "feedback": null
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T03:56:36.595580",
+    "weather": {
+      "temperature": 6.2,
+      "feels_like": 1.2,
+      "precipitation_current": 0.0,
+      "wind_speed": 25.2,
+      "wind_gusts": 43.6,
+      "cloud_cover": 100,
+      "humidity": 88,
+      "uv_index_current": 0.0,
+      "weather_code": 3,
+      "weather_description": "Overskyet",
+      "uv_index_max": 0.7,
+      "precipitation_sum": 9.5,
+      "precipitation_probability": 94,
+      "temp_min": 5.6,
+      "temp_max": 7.7,
+      "humidity_max": 94,
+      "wind_speed_max": 31.3,
+      "feels_like_max": -8.1,
+      "sunrise": "2026-12-29T08:46",
+      "sunset": "2026-12-29T15:54",
+      "fetched_at": "2026-12-29T03:56:36.814197"
+    },
+    "pollen": {
+      "region": "48",
+      "grass": 0,
+      "grass_level": "ingen",
+      "birch": 0,
+      "birch_level": "ingen",
+      "mugwort": 0,
+      "mugwort_level": "ingen",
+      "el": 0,
+      "el_level": "ingen",
+      "hassel": 0,
+      "hassel_level": "ingen",
+      "elm": 0,
+      "is_season": false,
+      "api_ok": true,
+      "grass_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "birch_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "mugwort_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "el_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "forecast_dates": [
+        "30. Dec",
+        "31. Dec",
+        "1. Jan"
+      ]
+    },
+    "recommendation": {
+      "spf": "Ingen solcreme nødvendig",
+      "pill": false,
+      "umbrella": true,
+      "clothing_outer": "Efterårsjakke",
+      "clothing_layers": "Trøje + jakke",
+      "summary": "Efterårsjakke, Paraply",
+      "ml_override": false,
+      "ml_adjustments": {}
+    },
+    "feedback": null
   }
 ]
