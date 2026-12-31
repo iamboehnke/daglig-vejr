@@ -18807,5 +18807,88 @@
       }
     },
     "feedback": null
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T03:00:18.026686",
+    "weather": {
+      "temperature": 5.0,
+      "feels_like": 1.8,
+      "precipitation_current": 0.0,
+      "wind_speed": 12.6,
+      "wind_gusts": 21.6,
+      "cloud_cover": 90,
+      "humidity": 96,
+      "uv_index_current": 0.0,
+      "weather_code": 3,
+      "weather_description": "Overskyet",
+      "uv_index_max": 0.2,
+      "precipitation_sum": 5.4,
+      "precipitation_probability": 100,
+      "temp_min": 3.5,
+      "temp_max": 5.9,
+      "humidity_max": 96,
+      "wind_speed_max": 23.0,
+      "feels_like_max": -6.6,
+      "sunrise": "2026-12-31T08:45",
+      "sunset": "2026-12-31T15:56",
+      "fetched_at": "2026-12-31T03:00:18.212550"
+    },
+    "pollen": {
+      "region": "48",
+      "grass": 0,
+      "grass_level": "ingen",
+      "birch": 0,
+      "birch_level": "ingen",
+      "mugwort": 0,
+      "mugwort_level": "ingen",
+      "el": 0,
+      "el_level": "ingen",
+      "hassel": 0,
+      "hassel_level": "ingen",
+      "elm": 0,
+      "is_season": false,
+      "api_ok": true,
+      "grass_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "birch_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "mugwort_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "el_forecast": [
+        "ukendt",
+        "ukendt",
+        "ukendt"
+      ],
+      "forecast_dates": [
+        "1. Jan",
+        "2. Jan",
+        "3. Jan"
+      ]
+    },
+    "recommendation": {
+      "spf": "Ingen solcreme nødvendig",
+      "pill": false,
+      "umbrella": true,
+      "clothing_outer": "Efterårsjakke",
+      "clothing_layers": "Trøje + jakke",
+      "summary": "Efterårsjakke, Paraply",
+      "ml_override": true,
+      "ml_adjustments": {
+        "pill_grass_threshold": 20,
+        "umbrella_prob_threshold": 40,
+        "spf_threshold_offset": 0.5
+      }
+    },
+    "feedback": null
   }
 ]
