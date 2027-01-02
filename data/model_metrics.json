@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-26T11:29:17.742128",
+  "trained_at": "2027-01-02T11:58:28.840996",
   "labeled_samples": 34,
   "cv_accuracy_mean": 0.6143,
   "cv_accuracy_std": 0.1245,
